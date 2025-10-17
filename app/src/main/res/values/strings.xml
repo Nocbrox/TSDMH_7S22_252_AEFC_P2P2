@@ -1,0 +1,100 @@
+<resources>
+<string name="app_name">TSDMH_7S22_252_AEFC_P2P2</string>
+    <string name="p1t1">Cuestionario sobre Base de Datos</string>
+    <string name="p1t2">Topicos Selectos de Dispositivos Moviles Hibridos</string>
+    <string name="p1t3">Fernandez Cortez Alan Eduardo</string>
+    <string name="p1t4">7s22</string>
+    <string name="p1desimg1">Logo de la aplicación</string>
+
+
+<string name="pregunta1">1. ¿Qué es una base de datos?</string>
+<string name="p1a">A) Un conjunto de programas</string>
+<string name="p1b">B) Un conjunto de datos organizados</string>
+<string name="p1c">C) Un sistema operativo</string>
+<string name="p1d">D) Un navegador web</string>
+
+<string name="pregunta2">2. ¿Para qué se utiliza una base de datos?</string>
+<string name="p2a">A) Para almacenar y recuperar datos</string>
+<string name="p2b">B) Para crear gráficos y presentaciones</string>
+<string name="p2c">C) Para desarrollar aplicaciones web</string>
+<string name="p2d">D) Para jugar juegos en línea</string>
+
+<string name="pregunta3">3. ¿Qué es un campo en una base de datos?</string>
+<string name="p3a">A) Un registro completo</string>
+<string name="p3b">B) Un tipo de dato</string>
+<string name="p3c">C) Una columna de una tabla</string>
+<string name="p3d">D) Una fila de una tabla</string>
+
+<string name="pregunta4">4. ¿Qué es un registro en una base de datos?</string>
+<string name="p4a">A) Un campo de una tabla</string>
+<string name="p4b">B) Una fila de una tabla</string>
+<string name="p4c">C) Una columna de una tabla</string>
+<string name="p4d">D) Un tipo de dato</string>
+
+<string name="pregunta5">5. ¿Qué es una tabla en una base de datos?</string>
+<string name="p5a">A) Un conjunto de campos</string>
+<string name="p5b">B) Un conjunto de registros</string>
+<string name="p5c">C) Un tipo de dato</string>
+<string name="p5d">D) Un sistema de gestión de bases de datos</string>
+
+<string name="pregunta6">6. ¿Qué es SQL?</string>
+<string name="p6a">A) Un lenguaje de programación</string>
+<string name="p6b">B) Un sistema de gestión de bases de datos</string>
+<string name="p6c">C) Un tipo de base de datos</string>
+<string name="p6d">D) Un lenguaje de consulta estructurado</string>
+
+<string name="pregunta7">7. ¿Qué significa CRUD?</string>
+<string name="p7a">A) Crear, Leer, Actualizar, Eliminar</string>
+<string name="p7b">B) Consultar, Recuperar, Utilizar, Depurar</string>
+<string name="p7c">C) Crear, Relacionar, Unir, Depurar</string>
+<string name="p7d">D) Consultar, Registrar, Utilizar, Descargar</string>
+
+<string name="pregunta8">8. ¿Qué es un sistema de gestión de bases de datos?</string>
+<string name="p8a">A) Un tipo de base de datos</string>
+<string name="p8b">B) Un software que gestiona bases de datos</string>
+<string name="p8c">C) Un lenguaje de programación</string>
+<string name="p8d">D) Un sistema operativo</string>
+
+<string name="pregunta9">9. ¿Qué es una clave primaria?</string>
+<string name="p9a">A) Un campo que identifica de manera única cada registro</string>
+<string name="p9b">B) Un campo que se utiliza para relacionar tablas</string>
+<string name="p9c">C) Un campo que se utiliza para ordenar registros</string>
+<string name="p9d">D) Un campo que se utiliza para filtrar registros</string>
+
+<string name="pregunta10">10. ¿Qué es un backup?</string>
+<string name="p10a">A) Una copia de seguridad de la base de datos</string>
+<string name="p10b">B) Un proceso para recuperar datos</string>
+<string name="p10c">C) Un tipo de seguridad para proteger la base de datos</string>
+<string name="p10d">D) Un tipo de índice para mejorar el rendimiento</string>
+
+<string name="pregunta11">11. ¿Qué es una consulta?</string>
+<string name="p11a">A) Una solicitud para insertar nuevos registros</string>
+<string name="p11b">B) Una solicitud para recuperar datos específicos</string>
+<string name="p11c">C) Una solicitud para actualizar registros existentes</string>
+<string name="p11d">D) Una solicitud para eliminar registros</string>
+
+<string name="pregunta12">12. ¿Qué es un dato?</string>
+<string name="p12a">A) Un conjunto de información</string>
+<string name="p12b">B) Un tipo de campo</string>
+<string name="p12c">C) Un registro completo</string>
+<string name="p12d">D) Una unidad de información</string>
+
+<string name="pregunta13">13. ¿Qué es una base de datos relacional?</string>
+<string name="p13a">A) Una base de datos que utiliza tablas para almacenar datos</string>
+<string name="p13b">B) Una base de datos que utiliza gráficos para representar datos</string>
+<string name="p13c">C) Una base de datos que utiliza árboles para almacenar datos</string>
+<string name="p13d">D) Una base de datos que utiliza redes para almacenar datos</string>
+
+<string name="pregunta14">14. ¿Qué es la integridad de los datos?</string>
+<string name="p14a">A) La capacidad de la base de datos para proteger los datos</string>
+<string name="p14b">B) La capacidad de la base de datos para garantizar la consistencia de los datos</string>
+<string name="p14c">C) La capacidad de la base de datos para recuperar datos</string>
+<string name="p14d">D) La capacidad de la base de datos para almacenar datos</string>
+
+<string name="pregunta15">15. ¿Por qué es importante la seguridad de la base de datos?</string>
+<string name="p15a">A) Para garantizar la integridad de los datos</string>
+<string name="p15b">B) Para proteger los datos contra accesos no autorizados</string>
+<string name="p15c">C) Para mejorar el rendimiento de la base de datos</string>
+<string name="p15d">D) Para reducir el tamaño de la base de datos</string>
+</resources>
+
